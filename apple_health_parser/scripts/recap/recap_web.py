@@ -17,7 +17,10 @@ from apple_health_parser.scripts.recap.recap_html import (
     HtmlSectionData,
     get_recap_report_html,
 )
-from apple_health_parser.scripts.recap.recap_plot import get_recap_figures
+from apple_health_parser.scripts.recap.recap_plot import (
+    get_recap_figures,
+    get_recap_heatmap,
+)
 from apple_health_parser.scripts.recap.recap_stats import get_recap_stats
 from apple_health_parser.utils.logging import logger
 from apple_health_parser.utils.parser import Parser
@@ -254,10 +257,15 @@ async def generate_recap_report_html(
                 metadata.color,
             )
 
+            heatmap_figure = get_recap_heatmap(
+                df_day, metadata.axis_label, metadata.color
+            )
+
             html_section_data[flag] = HtmlSectionData(
                 year=year,
                 figure=figure,
                 box_figure=box_figure,
+                heatmap_figure=heatmap_figure,
                 stats_text=stats_text,
                 quantiles=quantiles,
             )

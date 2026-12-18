@@ -95,7 +95,7 @@ def main(zip_file: str, year: int = date.today().year) -> None:
 
             df_day, stats_text, (q_min, q1, q2, q3, q_max) = get_recap_stats(df, flag)
 
-            image, box_image = get_recap_plots(
+            image, box_image, heatmap_image = get_recap_plots(
                 flag,
                 df_merged,
                 df_day,
@@ -110,6 +110,7 @@ def main(zip_file: str, year: int = date.today().year) -> None:
                 year=year,
                 image_data=image,
                 box_image_data=box_image,
+                heatmap_image_data=heatmap_image,
                 stats_text=stats_text,
                 quantiles=(q_min, q1, q2, q3, q_max),
             )

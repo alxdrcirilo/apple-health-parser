@@ -14,6 +14,7 @@ class HtmlSectionData:
     year: int
     figure: go.Figure
     box_figure: go.Figure
+    heatmap_figure: go.Figure
     stats_text: str
     quantiles: tuple[float, float, float, float, float]
 
@@ -98,6 +99,9 @@ def get_recap_report_html(
         box_chart_html = _make_figure_responsive(section_data.box_figure).to_html(
             include_plotlyjs=False, full_html=False, config=chart_config
         )
+        heatmap_html = _make_figure_responsive(section_data.heatmap_figure).to_html(
+            include_plotlyjs=False, full_html=False, config=chart_config
+        )
 
         sections.append(f"""
 <section class="metric" data-flag="{html.escape(flag)}">
@@ -106,15 +110,26 @@ def get_recap_report_html(
   <div class="chart-frame">{chart_html}</div>
   <p class="stats">{_render_stats_text(section_data.stats_text)}</p>
   <div class="chart-frame">{box_chart_html}</div>
+  <div class="chart-frame heatmap">{heatmap_html}</div>
   <table class="summary">
     <caption>Five-number summary</caption>
+    <thead>
+      <tr>
+        <th scope="col">Min</th>
+        <th scope="col">Q1</th>
+        <th scope="col">Median</th>
+        <th scope="col">Q3</th>
+        <th scope="col">Max</th>
+      </tr>
+    </thead>
     <tbody>
-      <tr><th scope="row">Metric</th><td>{unit}</td></tr>
-      <tr><th scope="row">Min</th><td>{q_min:.2f} {unit}</td></tr>
-      <tr><th scope="row">Q1</th><td>{q1:.2f} {unit}</td></tr>
-      <tr><th scope="row">Median</th><td>{q2:.2f} {unit}</td></tr>
-      <tr><th scope="row">Q3</th><td>{q3:.2f} {unit}</td></tr>
-      <tr><th scope="row">Max</th><td>{q_max:.2f} {unit}</td></tr>
+      <tr>
+        <td>{q_min:.2f} {unit}</td>
+        <td>{q1:.2f} {unit}</td>
+        <td>{q2:.2f} {unit}</td>
+        <td>{q3:.2f} {unit}</td>
+        <td>{q_max:.2f} {unit}</td>
+      </tr>
     </tbody>
   </table>
 </section>""")
