@@ -130,9 +130,7 @@ def get_recap_report(
         pdf.ln(6)
 
         if section_data.heatmap_image_data is not None:
-            pdf.image(
-                section_data.heatmap_image_data, w=WIDTH, keep_aspect_ratio=True
-            )
+            pdf.image(section_data.heatmap_image_data, w=WIDTH, keep_aspect_ratio=True)
             pdf.ln(4)
 
         q_min, q1, q2, q3, q_max = quantiles

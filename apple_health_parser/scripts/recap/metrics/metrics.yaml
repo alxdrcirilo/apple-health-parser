@@ -478,3 +478,17 @@ HKQuantityTypeIdentifierEnvironmentalSoundReduction:
   summary_template: >
     Over the period, your average environmental sound reduction was **{dist_avg:.1f} dB**, with a median of **{dist_median:.1f} dB**. Your lowest average was **{dist_min:.1f} dB**, while your highest was **{dist_max:.1f} dB**. You have **{dist_count} days** of sound reduction data.
   unit: dB
+
+HKQuantityTypeIdentifierDietaryCaffeine:
+  axis_label: Caffeine (mg)
+  color: "#6F4E37"
+  description: Sum of dietary caffeine per week, in milligrams. Shows caffeine intake trends over the year.
+  flag: HKQuantityTypeIdentifierDietaryCaffeine
+  marker_color: "#8B6914"
+  name: Dietary Caffeine
+  operation: "sum"
+  plot_type: "bar"
+  summary_template: >
+    Over the period, you consumed a total of **{dist_total:.0f} mg** of caffeine. On average, you had **{dist_avg:.0f} mg** per day, with a median daily intake of **{dist_median:.0f} mg**. Your lowest day saw **{dist_min:.0f} mg**, while your highest reached **{dist_max:.0f} mg**. In total, you logged caffeine on **{dist_count} days**.
+  unit: mg
+

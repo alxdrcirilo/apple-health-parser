@@ -5,7 +5,7 @@ hide:
 
 # Flags
 
-There are 42 flags defined in *Apple Health Parser* at the moment.
+There are 44 flags defined in *Apple Health Parser* at the moment.
 
 | **Flag**                                                  | Name                               | Unit        | Color   | Colormap |
 |-----------------------------------------------------------|------------------------------------|-------------|---------|----------|
@@ -16,6 +16,7 @@ There are 42 flags defined in *Apple Health Parser* at the moment.
 | `HKQuantityTypeIdentifierActiveEnergyBurned`              | Active Energy Burned               | kcal        | #E7103D | YlOrRd   |
 | `HKQuantityTypeIdentifierAppleExerciseTime`               | Exercise Time                      | min         | #80EB03 | viridis  |
 | `HKQuantityTypeIdentifierAppleStandTime`                  | Stand Time                         | min         | #03C9D6 | viridis  |
+| `HKQuantityTypeIdentifierAppleSleepingWristTemperature`   | Apple Sleeping Wrist Temperature   | °C          | #000000 | viridis  |
 | `HKQuantityTypeIdentifierBasalEnergyBurned`               | Basal Energy Burned                | kcal        | #000000 | viridis  |
 | `HKQuantityTypeIdentifierBodyFatPercentage`               | Body Fat Percentage                | \%          | #000000 | viridis  |
 | `HKQuantityTypeIdentifierBodyMass`                        | Body Mass                          | kg          | #000000 | viridis  |
@@ -24,9 +25,10 @@ There are 42 flags defined in *Apple Health Parser* at the moment.
 | `HKQuantityTypeIdentifierCyclingFunctionalThresholdPower` | Cycling Functional Threshold Power | watts       | #000000 | viridis  |
 | `HKQuantityTypeIdentifierCyclingPower`                    | Cycling Power                      | watts       | #000000 | viridis  |
 | `HKQuantityTypeIdentifierCyclingSpeed`                    | Cycling Speed                      | km/h        | #000000 | viridis  |
+| `HKQuantityTypeIdentifierDietaryCaffeine`                 | Dietary Caffeine                   | mg          | #6F4E37 | viridis  |
 | `HKQuantityTypeIdentifierDistanceCycling`                 | Distance Cycling                   | km          | #000000 | viridis  |
 | `HKQuantityTypeIdentifierDistanceWalkingRunning`          | Distance Walking Running           | km          | #000000 | oryel    |
-| `HKQuantityTypeIdentifierEnvironmentalAudioExposure`      | Audio Exposure                     | db          | #000000  | viridis  |
+| `HKQuantityTypeIdentifierEnvironmentalAudioExposure`      | Audio Exposure                     | db          | #000000 | viridis  |
 | `HKQuantityTypeIdentifierEnvironmentalSoundReduction`     | Environmental Sound Reduction      | db          | #000000 | viridis  |
 | `HKQuantityTypeIdentifierFlightsClimbed`                  | Flights Climbed                    | count       | #000000 | viridis  |
 | `HKQuantityTypeIdentifierHeadphoneAudioExposure`          | Headphone Audio Exposure           | db          | #000000 | viridis  |

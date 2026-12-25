@@ -88,6 +88,12 @@ HKQuantityTypeIdentifierCyclingSpeed:
   color: "#000000"
   colormap: viridis
 
+HKQuantityTypeIdentifierDietaryCaffeine:
+  name: Dietary Caffeine
+  unit: mg
+  color: "#6F4E37"
+  colormap: viridis
+
 HKQuantityTypeIdentifierDistanceCycling:
   name: Distance Cycling
   unit: km
